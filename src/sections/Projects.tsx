@@ -21,14 +21,7 @@ const projects = [
 		live: "#",
 	},
 
-	{
-		title: "Community Project",
-		description:
-			"Ongoing collaborative software project developed as part of community contribution and practical teamwork.",
-		image: confidfaceImg,
-		github: "https://github.com/KaviduDinal",
-		live: "#",
-	},
+	
 
 	{
 		title: "ConfidFace",
