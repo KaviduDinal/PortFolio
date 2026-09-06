@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 // Temporarily using standard fonts to bypass Google Fonts connection issues during build
 // import { Inter, Space_Mono, Manrope, Playfair_Display } from 'next/font/google';
+// @ts-ignore: Next.js provides CSS side-effect import declarations through generated types
 import './globals.css';
 import Providers from '@/components/layout/Providers';
 
