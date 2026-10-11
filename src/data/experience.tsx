@@ -27,7 +27,7 @@ export interface CertificationItem {
 export const experience: ExperienceItem[] = [
   {
     id: 1,
-    role: "Batch Representative (SOCS)",
+    role: "Batch Cordinator (SOCS)",
     company: "Society of Computer Science – Sabaragamuwa University of Sri Lanka",
     period: "Jun 2024 – Sep 2025",
     description: "Led communication between students and the Society of Computer Science as the Batch Representative, supporting academic and community initiatives. Contributed to organizing student activities and strengthening collaboration within the department.",
