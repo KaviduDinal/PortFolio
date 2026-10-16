@@ -65,7 +65,7 @@ export const education: EducationItem[] = [
     degree: "BSc (Hons) in Software Engineering",
     institution: "Sabaragamuwa University of Sri Lanka",
     period: "2023 - 2027",
-    description: "Focused on software development, artificial intelligence, and modern web technologies."
+    description: "Focused on Software development, artificial intelligence, and modern web technologies."
   }
 ];
 
