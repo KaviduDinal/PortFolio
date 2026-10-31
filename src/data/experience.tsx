@@ -38,7 +38,7 @@ export const experience: ExperienceItem[] = [
     role: "Team Leader  (Hack Brigade)",
     company: "Hackventure AIESEC, University of Kelaniya",
     period: "Aug 2024 ",
-    description: "Led the Hack Brigade team in the Hackventure competition and guided the development of the Expiry Date Tracking System, a solution designed to Reduce Product waste and improve inventory management. Successfully advanced the team to the semi-final stage.",
+    description: "Led the Hack Brigade team in the Hackventure competition and guided the development of the Expiry Date Tracking System, a solution designed to Reduce Product waste and improve Inventory management. Successfully advanced the team to the semi-final stage.",
     skills: ["Team Leadership", "Hackathon", "Software Development", "Problem Solving", "UI UX Design", "Full Stack Development"]
   },
   {
