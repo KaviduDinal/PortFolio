@@ -13,7 +13,7 @@ export default function MLOps() {
         </h2>
         <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-8 backdrop-blur-sm">
           <p className="text-center text-gray-300 mb-8 max-w-2xl mx-auto">
-            My approach to MLOps involves automating the entire lifecycle of Machine Learning models, from data ingestion to deployment, ensuring scalability and reproducibility.
+            My approach to MLOps involves automating the entire lifecycle of Machine Learning models, from data ingestion to deployment, ensuring Scalability and Reproducibility.
           </p>
           <Pipeline3D />
         </div>
