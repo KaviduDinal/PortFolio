@@ -42,7 +42,7 @@ const projects = [
 	},
 
 	{
-		title: "Test Pilot",
+		title: "Test Pilot:",
 		description:
 			"Automation testing platform for generating tests and validating applications automatically.",
 		image: testpilotImg,
