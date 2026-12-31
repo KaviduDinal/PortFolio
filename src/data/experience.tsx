@@ -27,7 +27,7 @@ export interface CertificationItem {
 export const experience: ExperienceItem[] = [
   {
     id: 1,
-    role: "Batch Representative (SOCS)",
+    role: "Batch Cordinator (SOCS)",
     company: "Society of Computer Science – Sabaragamuwa University of Sri Lanka",
     period: "Jun 2024 – Sep 2025",
     description: "Led communication between students and the Society of Computer Science as the Batch Representative, supporting academic and community initiatives. Contributed to organizing student activities and strengthening collaboration within the department.",
@@ -65,7 +65,7 @@ export const education: EducationItem[] = [
     degree: "BSc (Hons) in Software Engineering",
     institution: "Sabaragamuwa University of Sri Lanka",
     period: "2023 - 2027",
-    description: "Focused on software development, artificial intelligence, and modern web technologies."
+    description: "Focused on Software Development, Artificial Intelligence, and Modern web technologies."
   }
 ];
 
