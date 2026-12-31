@@ -38,7 +38,7 @@ export const experience: ExperienceItem[] = [
     role: "Team Leader  (Hack Brigade)",
     company: "Hackventure AIESEC, University of Kelaniya",
     period: "Aug 2024 ",
-    description: "Led the Hack Brigade team in the Hackventure competition and guided the development of the Expiry Date Tracking System, a solution designed to reduce product waste and improve inventory management. Successfully advanced the team to the semi-final stage.",
+    description: "Led the Hack Brigade team in the Hackventure competition and guided the development of the Expiry Date Tracking System, a solution designed to Reduce Product waste and improve Inventory Management. Successfully advanced the team to the semi-final stage.",
     skills: ["Team Leadership", "Hackathon", "Software Development", "Problem Solving", "UI UX Design", "Full Stack Development"]
   },
   {
@@ -65,7 +65,7 @@ export const education: EducationItem[] = [
     degree: "BSc (Hons) in Software Engineering",
     institution: "Sabaragamuwa University of Sri Lanka",
     period: "2023 - 2027",
-    description: "Focused on Software Development, Artificial Intelligence, and Modern web technologies."
+    description: "Focused on Software Development, Artificial Intelligence, and Modern Web Technologies."
   }
 ];
 
